@@ -1,0 +1,92 @@
+/* External source: Google Fonts (Montserrat & Open Sans) */
+@import url("https://googleapis.com");
+
+/* CSS Variables */
+:root {
+  --font-body: "Open Sans", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+  --primary-color: #1b4332; /* deep forest green */
+  --secondary-color: #2d6a4f; /* trail green */
+  --accent-color: #e05a2b; /* terracotta orange */
+  --accent-hover: #c4491e; /* darker terracotta */
+  --light-surface: #f4f6f5; /* soft off-white */
+  --accent-soft: #95d5b2; /* soft mint for dark footer contrast */
+  --text-dark: #212529;
+}
+
+/* Global styles */
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  padding-top: 64px; /* offsets fixed navbar height */
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+h1,
+h2 {
+  text-transform: uppercase;
+}
+
+h2 {
+  margin-bottom: 2rem;
+}
+
+.trail-subheading {
+  color: var(--secondary-color);
+}
+
+.page-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.surface-light {
+  background-color: var(--light-surface);
+}
+
+/* Buttons */
+.btn-trail-filled {
+  border: 2px solid var(--accent-color);
+  background-color: var(--accent-color);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.btn-trail-filled:hover,
+.btn-trail-filled:focus {
+  border-color: var(--accent-hover);
+  background-color: var(--accent-hover);
+  color: #ffffff;
+}
+
+.btn-trail-outline {
+  border: 2px solid var(--accent-color);
+  padding: 8px 24px;
+  color: var(--primary-color);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.btn-trail-outline:hover,
+.btn-trail-outline:focus {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+/* Navbar */
+#main-nav {
+  background-color: var(--primary-color);
+}
+
+#main-nav .navbar-brand {
+  color: #ffffff;
+}

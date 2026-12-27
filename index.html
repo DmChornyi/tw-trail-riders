@@ -3,13 +3,109 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TW Trail Riders is a local cross-country and gravel cycling club in Royal Tunbridge Wells, Kent offering traffic-free group rides across the High Weald."
+    />
+    <title>TW Trail Riders | Home</title>
 
-    <!-- Custom CSS -->
+    <!-- External library: Bootstrap 5.3.3 CSS CDN -->
+    <link
+      href="https://jsdelivr.net"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom stylesheet -->
     <link rel="stylesheet" href="assets/css/style.css" />
-    <title>Document</title>
   </head>
-  <body>
-    <h1>Heading</h1>
-    <p>Paragraph</p>
+
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Fixed top navigation bar -->
+    <nav
+      id="main-nav"
+      class="navbar navbar-expand-lg fixed-top"
+      data-bs-theme="dark"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="fa-solid fa-person-biking me-2" aria-hidden="true"></i>TW
+          Trail Riders
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="rides.html">Rides &amp; Routes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a
+                href="join.html"
+                class="btn btn-trail-filled ms-lg-3 mt-2 mt-lg-0"
+                >Join Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main page content -->
+    <main></main>
+
+    <!-- External library: Bootstrap 5.3.3 JS bundle -->
+    <script
+      src="https://jsdelivr.net"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- External library: Font Awesome Kit -->
+    <script src="https://fontawesome.com" crossorigin="anonymous"></script>
+
+    <!-- Adapted from Boardwalk Games course template: collapse mobile navbar on in-page anchor clicks -->
+    <script>
+      document
+        .querySelectorAll(".navbar-collapse .nav-link")
+        .forEach((link) => {
+          link.addEventListener("click", function (e) {
+            const href = e.currentTarget.getAttribute("href");
+            if (href && href.startsWith("#")) {
+              const section = document.querySelector(href);
+              if (section) {
+                e.preventDefault();
+                const navbarHeight =
+                  document.querySelector("#main-nav").offsetHeight;
+                window.scroll({
+                  top: section.offsetTop - navbarHeight,
+                  behavior: "smooth",
+                });
+                document
+                  .querySelector(".navbar-collapse")
+                  .classList.remove("show");
+              }
+            }
+          });
+        });
+    </script>
   </body>
 </html>
