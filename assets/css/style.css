@@ -113,7 +113,57 @@ h2 {
   object-fit: cover;
 }
 
+/* Footer / contact section */
+#contact {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding-bottom: 3rem;
+}
+
+#contact h2 {
+  color: #ffffff;
+}
+
+#contact .trail-subheading {
+  color: var(--accent-soft);
+}
+
+#contact .contact-icon {
+  color: var(--accent-soft);
+  font-size: 1.1rem;
+  margin-right: 10px;
+}
+
+#contact .social-links a {
+  color: var(--accent-soft);
+  font-size: 1.75rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.3s ease-in-out;
+}
+
+#contact .social-links a:hover,
+#contact .social-links a:focus {
+  color: var(--accent-color);
+}
+
+#contact .table-schedule {
+  font-size: 0.85rem;
+}
+
+#contact .table-schedule * {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
 /* Media queries */
+@media screen and (min-width: 576px) {
+  #contact .table-schedule {
+    font-size: 0.95rem;
+  }
+}
+
 @media screen and (min-width: 768px) {
   #benefits .card-body {
     min-height: 170px;
