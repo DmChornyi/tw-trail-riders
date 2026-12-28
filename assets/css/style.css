@@ -90,3 +90,9 @@ h2 {
 #main-nav .navbar-brand {
   color: #ffffff;
 }
+
+/* Hero carousel */
+#trail-carousel img {
+  height: 360px;
+  object-fit: cover;
+}
