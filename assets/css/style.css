@@ -96,3 +96,32 @@ h2 {
   height: 360px;
   object-fit: cover;
 }
+
+/* Benefits and route cards */
+.trail-card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.trail-card:hover {
+  transform: translateY(-4px);
+}
+
+.trail-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Media queries */
+@media screen and (min-width: 768px) {
+  #benefits .card-body {
+    min-height: 170px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  #benefits .card-body {
+    min-height: 195px;
+  }
+}
