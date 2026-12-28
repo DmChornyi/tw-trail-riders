@@ -21,8 +21,68 @@
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
 
-  <body>
-    <header></header>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Fixed top navigation bar -->
+    <nav
+      id="main-nav"
+      class="navbar navbar-expand-lg fixed-top"
+      data-bs-theme="dark"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="fa-solid fa-person-biking me-2" aria-hidden="true"></i>TW
+          Trail Riders
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="rides.html"
+                >Rides &amp; Routes</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a
+                href="join.html"
+                class="btn btn-trail-filled ms-lg-3 mt-2 mt-lg-0"
+                >Join Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Rides page intro header -->
+    <header id="rides-header" class="surface-light page-section">
+      <div class="container text-center">
+        <h1 class="display-4">Rides &amp; Routes</h1>
+        <p class="lead fs-3 trail-subheading">
+          Traffic-free loops across Kent and the High Weald
+        </p>
+        <p class="col-12 col-lg-8 mx-auto my-3">
+          Every group ride starts and finishes near Royal Tunbridge Wells, using
+          forest tracks, bridleways, and surfaced greenways. Pick the distance
+          and grade that matches your pace.
+        </p>
+      </div>
+    </header>
 
     <!-- Main page content -->
     <main></main>
