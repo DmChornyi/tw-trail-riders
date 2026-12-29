@@ -85,7 +85,85 @@
       </div>
     </header>
 
-    <main></main>
+    <main>
+      <!-- Trial ride booking form section (adapted from Boardwalk Games booking.html) -->
+      <section id="booking-form" class="container page-section">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8">
+            <h2 class="display-6">Trial ride inquiry</h2>
+            <form action="success.html" method="GET">
+              <div class="row">
+                <div class="col-12 col-lg-6 mb-3">
+                  <label for="name" class="form-label">Name</label>
+                  <input
+                    class="form-control"
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                  />
+                </div>
+                <div class="col-12 col-lg-6 mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                  />
+                </div>
+                <div class="col-12 col-lg-6 mb-3">
+                  <label for="phone" class="form-label">Phone number</label>
+                  <input
+                    class="form-control"
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    required
+                  />
+                </div>
+                <div class="col-12 col-lg-6 mb-3">
+                  <label for="ride-group" class="form-label">Ride group</label>
+                  <select
+                    id="ride-group"
+                    class="form-select"
+                    name="ride-group"
+                    required
+                  >
+                    <option value="" selected>Select</option>
+                    <option value="green-social">
+                      Green — Social (Sat, 09:00)
+                    </option>
+                    <option value="blue-xc">Blue — XC (Wed, 18:00)</option>
+                    <option value="red-endurance">
+                      Red — Endurance (Sun, 08:30)
+                    </option>
+                    <option value="bedgebury-loop">
+                      Bedgebury Forest Intro Loop
+                    </option>
+                  </select>
+                </div>
+                <div class="col-12 mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    class="form-control"
+                    rows="6"
+                    id="message"
+                    name="message"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-trail-outline mb-4">
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- Footer and contact section -->
     <footer id="contact" class="mt-auto">
